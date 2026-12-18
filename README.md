@@ -1,18 +1,29 @@
 # Hi, I'm Yugank Maurya 👋
+### I learn in public — and teach what I learn, in simple words.
 
-**BSc Data Science student @ Chandigarh University** · Building in public toward a Data Science / ML internship (May 2027)
+**BSc Data Science student @ Chandigarh University** · Data Science · Machine Learning · Full-Stack Development
 
-I'm running a **60-day public sprint** to become internship-ready for Data Science, ML, and Data Analyst roles — daily commits, weekly projects, no zero days.
+Most students get lost between 50 courses and zero direction. So I'm doing the opposite: **one roadmap, daily practice, and teaching every concept back in plain language** — the way I wish someone had taught me. If you're a student learning Data Science, ML, or coding, you can learn alongside me, step by step.
 
-### 🔥 Current sprint
-- **[60-days-data-science](https://github.com/anantmaurya245-oss/60-days-data-science)** — my one-place study hub: 8-week roadmap, resources, notebooks, SQL practice, projects, and a daily log
-- Week 1: Python + pandas data cleaning · then SQL/Excel → Statistics/EDA → ML → 2 portfolio projects → applications
+---
 
-### 🧭 Also learning
-- **Full-stack development** — HTML/CSS/JavaScript → React → Node.js → PostgreSQL (roadmap in the sprint repo)
-- **BTech CSE (AI & ML) core** — DSA, DBMS, OS, Computer Networks, Deep Learning, NLP
+## 🎓 Learn with me — start here
+I'm running a **60-day public sprint** to become internship-ready for Data Science, ML, and Data Analyst roles. Everything is free and open:
 
-### 🛠️ Tech stack
+- 📍 **[60-days-data-science](https://github.com/anantmaurya245-oss/60-days-data-science)** — my complete study hub: roadmap, best resources, notebooks, SQL practice, projects, daily log
+- 🗺️ **8-week roadmap** — Python/pandas → SQL/Excel → Statistics/EDA → ML → 2 portfolio projects → internship applications
+- 🌐 **Full-stack track** — HTML/CSS/JavaScript → React → Node.js → PostgreSQL, with projects
+- 🎓 **BTech CSE (AI & ML) track** — every subject semester-wise (DSA, DBMS, OS, Networks, Deep Learning) with the best free resource for each
+
+**How to follow along:** open the repo, start at Week 1, do one day at a time. I commit daily — match my streak.
+
+## 📚 What I teach / share here
+- Data Science & ML concepts explained simply, with notebooks you can run
+- Python, pandas, and SQL practice with real messy data
+- Full-stack development, project by project
+- Honest student guidance: what to study, in what order, and what to skip
+
+## 🛠️ My toolkit
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -22,11 +33,12 @@ I'm running a **60-day public sprint** to become internship-ready for Data Scien
 
 Learning next: React · Node.js · Power BI · Streamlit · PyTorch
 
-### 🚀 Built so far
-- [InternForge](https://internforge-yug-fbe7.vercel.app/) — ATS resume checker + JD score + internship tracker
+## 🚀 Built so far
+- [InternForge](https://internforge-yug-fbe7.vercel.app/) — ATS resume checker + JD score + internship tracker, built for students like us
 - [HookForge](https://hookforge-reelforge-yug-fbe7.vercel.app/) — free reels hook generator
 - REELFORGE — short-form video editing for businesses (my freelance work)
 
-### 📌 Goal
-Internship-ready by **13 February 2027**, applying through spring, interning from **May 2027**.
-Follow the daily log in [60-days-data-science](https://github.com/anantmaurya245-oss/60-days-data-science) to watch it happen.
+## 🎯 The mission
+Internship-ready by **13 February 2027** · Data Science / ML internship from **May 2027** · and a public trail of notes that helps the next student do it faster.
+
+> *"The best way to learn is to teach. So I teach everything I learn — follow along."*
