@@ -12,8 +12,8 @@ I'm running a **60-day public sprint** to become internship-ready for Data Scien
 
 - 📍 **[60-days-data-science](https://github.com/anantmaurya245-oss/60-days-data-science)** — my complete study hub: roadmap, best resources, notebooks, SQL practice, projects, daily log
 - 🗺️ **8-week roadmap** — Python/pandas → SQL/Excel → Statistics/EDA → ML → 2 portfolio projects → internship applications
-- 🌐 **Full-stack track** — HTML/CSS/JavaScript → React → Node.js → PostgreSQL, with projects
-- 🎓 **BTech CSE (AI & ML) track** — every subject semester-wise (DSA, DBMS, OS, Networks, Deep Learning) with the best free resource for each
+- 🌐 **[full-stack-development](https://github.com/anantmaurya245-oss/full-stack-development)** — HTML/CSS/JavaScript → React → Node.js → PostgreSQL, with projects
+- 🎓 **[btech-cse-ai-ml](https://github.com/anantmaurya245-oss/btech-cse-ai-ml)** — every BTech CSE AI/ML subject semester-wise (DSA, DBMS, OS, Networks, Deep Learning) with the best free resource for each
 
 **How to follow along:** open the repo, start at Week 1, do one day at a time. I commit daily — match my streak.
 
